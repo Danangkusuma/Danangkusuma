@@ -7,6 +7,4 @@ Mahasiswa Teknik Informatika di **Universitas Semarang (USM)**, berbasis di Sema
 - **Infra & Tools:** Linux (Ubuntu), Git, Jaringan Komputer
 - **Hardware:** ESP32-S3 & IoT Prototypes
 
-**Featured**
-- [`rfid-pc-lock`](https://github.com/Danangkusuma/rfid-pc-lock) — Prototipe kunci layar komputer berbasis RFID & ESP32-S3 (USB HID)
-- 🌐 [danangkusuma.my.id](https://danangkusuma.my.id)
+🌐 [danangkusuma.my.id](https://danangkusuma.my.id)
